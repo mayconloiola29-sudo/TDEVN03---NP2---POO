@@ -1,0 +1,34 @@
+descrevendo os 4 pilares de POO 
+juntando os exemplos de cada pilar e a explicação de um restaurante
+
+
+Abstração:
+
+Consiste em focar nos aspectos essenciais de um objeto do mundo real e ocultar os detalhes complexos de funcionamento interno.
+
+ex:o cliente olha o cardápio e pede o prato. Ele não vê a cozinha nem a receita.
+
+
+
+Encapsulamento:
+
+É a prática de proteger os dados internos de um objeto, restringindo o acesso direto a eles e controlando como são modificados.
+
+ex:só o caixa mexe no dinheiro, e só o chef mexe nos ingredientes. O cliente não entra na cozinha.
+
+
+
+Herança:
+
+Permite que uma nova classe (classe filha ou subclasse) herde atributos e métodos de uma classe já existente (classe pai ou superclasse). Isso evita a repetição de código e cria uma hierarquia lógica.
+
+ex: garçom, chef e caixa são todos funcionários. Todos têm nome, uniforme e salário, e cada um tem a sua função própria.
+
+
+
+
+Polimorfismo:
+
+É a capacidade de objetos de diferentes classes responderem de maneiras distintas a um mesmo método ou interface.
+
+ex: quando o gerente diz "trabalhem!", o garçom atende as mesas, o chef cozinha e o caixa recebe os pagamentos.
